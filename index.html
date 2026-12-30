@@ -1,0 +1,56 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>آزمون علوم ششم</title>
+<style>body{font-family:Vazirmatn,Tahoma,sans-serif;background:#eef4f8;color:#111;margin:0;padding:10px;line-height:2;user-select:none;-webkit-user-select:none}main{max-width:640px;margin:auto}.c{background:#fff;border-radius:12px;padding:10px 14px;margin:10px 0}input,select,textarea,button{font:inherit;width:100%;box-sizing:border-box;padding:6px;margin:4px 0;border:1px solid #889;border-radius:8px;background:#fff;color:#111;user-select:text;-webkit-user-select:text}button{background:#0a6;color:#fff;border:0}.in{width:8em;display:inline-block}#rp{user-select:text;-webkit-user-select:text}#bar{position:sticky;top:0;background:#123;color:#fff;text-align:center;border-radius:8px;display:none}pre{white-space:pre-wrap;font:inherit}</style>
+<body><main><div class="c">اگر این صفحه را می‌بینی، فایل درست باز شده.</div><div class="c" style="text-align:center"><b>دبستان دخترانه پانزده خرداد<br>آزمون علوم پایه ششم</b></div><div id="bar"></div><div id="app"></div></main>
+<script>
+var K=JSON.parse(decodeURIComponent(escape(atob('eyJ0MCI6ICLYryIsICJ0MSI6ICLZhiIsICJ0MiI6ICLYryIsICJ0MyI6ICLZhiIsICJtMCI6ICLYqNin2LHYp9mGINin2LPbjNiv24wiLCAibTEiOiAi2KzYs9mFINix2Kcg2YXYqtmI2YLZgSDaqdmG2K8iLCAibTIiOiAi2K/ZiNiv2qnYtCIsICJjMCI6ICLYotiq2LTigIzZgdi02KfZhiDYrtin2YXZiNi0INin2LPYqi4iLCAiYzEiOiAi2KLYqti04oCM2YHYtNin2YYg2YbbjNmF2YfigIzZgdi52KfZhCDYp9iz2KouIiwgImMyIjogItmG2YjYuduMINiz2YbaryDYotiq2LTigIzZgdi02KfZhtuMINin2LPYqi4iLCAibjAiOiAiNDAiLCAiZDAiOiAi2obZviIsICJuMSI6ICI1MCIsICJkMSI6ICLYsdin2LPYqiIsICJuMiI6ICIwIiwgImQyIjogItiz2KfaqdmGIn0=')))),$=function(i){return document.getElementById(i)},app=$('app'),S=null,last=0,W=[Date.parse('2026-12-30T00:00:00+03:30'),Date.parse('2026-12-30T23:59:59+03:30')],id='ex3'+W.join('_');
+function until(){return W[2]?Math.min(W[1],S.start+W[2]*60000):W[1]}
+function dur(ms){var s=Math.round(ms/1000);return fa(Math.floor(s/60))+' دقیقه و '+fa(s%60)+' ثانیه'}
+function fa(x){return String(x).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d]})}
+function when(t){return new Date(t).toLocaleString('fa-IR',{month:'long',day:'numeric',hour:'2-digit',minute:'2-digit'})}
+function save(){try{localStorage.setItem(id,JSON.stringify(S))}catch(e){}}
+function mix(a){return a.slice().sort(function(){return Math.random()-.5})}
+function sel(n,o,t){return '<div>'+t+'<select data-k="'+n+'"><option value="">انتخاب کن</option>'+o.map(function(x){return '<option value="'+x[0]+'">'+x[1]+'</option>'}).join('')+'</select></div>'}
+function same(a){return a.map(function(x){return [x,x]})}
+function txt(n,t,big){return '<div>'+t+(big?'<textarea rows="3" data-k="'+n+'"></textarea>':'<input data-k="'+n+'">')+'</div>'}
+function card(t,h){return '<div class="c"><b>'+t+'</b>'+h+'</div>'}
+var TF=['زمین‌لرزه یک پدیده‌ی طبیعی است.','از دهانه‌ی آتش‌فشان خاموش گاز خارج می‌شود.','نیرو می‌تواند شکل جسم را تغییر دهد.','دو نیروی هم‌جهت اثر یکدیگر را خنثی می‌کنند.'];
+var B=['مواد خروجی آتش‌فشان به سه دسته‌ی جامد، {0} و {1} تقسیم می‌شوند.','انرژی زمین‌لرزه به صورت امواج {2} به سطح زمین می‌رسد.','آتش‌فشان‌ها می‌توانند فعال، {3} یا خاموش باشند.','نیرو اثر متقابل بین دو {4} است.'];
+var MC=[['کدام مورد از ضررهای آتش‌فشان است؟',['خاک حاصلخیز','باران اسیدی','چشمه‌ی آب‌گرم']],['توقف توپ توسط دروازه‌بان نشان می‌دهد نیرو می‌تواند:',['جسم را متوقف کند','جرم را کم کند','جنس را عوض کند']],['گدازه از کدام بخش به سمت دهانه بالا می‌آید؟',['دودکش','مخروط','دامنه']]];
+var F=['الف) نیروی ۳۰ به سمت راست و نیروی ۷۰ به سمت چپ','ب) نیروی ۲۰ و نیروی ۳۰، هر دو به سمت راست','پ) نیروی ۲۵ به سمت راست و نیروی ۲۵ به سمت چپ'];
+var O=['الف) دو سنگ آتش‌فشانی','ب) دو اقدام قبل از زمین‌لرزه','پ) دو اقدام بعد از زمین‌لرزه'],E=['الف) شوت کردن توپِ ساکن','ب) مچاله کردن کاغذ','پ) ضربه‌ی سر به توپِ در حال حرکت'],Y=['الف) چرا بعضی زمین‌لرزه‌ها را حس نمی‌کنیم؟','ب) چرا دو نفری راحت‌تر می‌توان یک کمد سنگین را هل داد؟'];
+var Z=['دوستت می‌گوید: «دیوار را هل دادم ولی تکان نخورد، پس هیچ نیرویی به آن وارد نکرده‌ام.» با او موافقی؟ دلیلت را با یک مثال از خودت بنویس.','خاک اطراف آتش‌فشان برای کشاورزی خوب است. اگر کشاورز بودی، کنار یک آتش‌فشان زمین می‌خریدی؟ با دو دلیل از نظر خودت توضیح بده.'];var L={};Z.forEach(function(t,i){L['z'+i]='۹: '+t});TF.forEach(function(t,i){L['t'+i]='۱: '+t});['جای خالی ۱','جای خالی ۲','امواج …','فعال، … یا خاموش','بین دو …'].forEach(function(t,i){L['b'+i]='۲: '+t});MC.forEach(function(q,i){L['m'+i]='۳: '+q[0]});['سبلان','تفتان','سنگ پا'].forEach(function(t,i){L['c'+i]='۴: '+t});F.forEach(function(t,i){L['n'+i]='۶: '+t+' / نیروی خالص';L['d'+i]='۶: '+t+' / جهت'});O.forEach(function(t,i){L['o'+i]='۵: '+t});E.forEach(function(t,i){L['e'+i]='۷: '+t});Y.forEach(function(t,i){L['y'+i]='۸: '+t});
+function forces(){
+if(!S.R){var t=mix([1,2,3,4,5,6,7,8,9]).map(function(x){return x*10});S.R=[[[t[0]],[t[1]]],Math.random()<.5?[[t[2],t[3]],[]]:[[],[t[2],t[3]]],[[t[4]],[t[4]]]];S.ord=mix([0,1,2,3,4,5,6,7,8]);save()}
+S.R.forEach(function(f,i){var r=f[0].reduce(function(a,b){return a+b},0),l=f[1].reduce(function(a,b){return a+b},0);K['n'+i]=String(Math.abs(r-l));K['d'+i]=r>l?'راست':r<l?'چپ':'ساکن';
+F[i]=['الف','ب','پ'][i]+') به سمت راست: '+(fa(f[0].join(' و '))||'ندارد')+'، به سمت چپ: '+(fa(f[1].join(' و '))||'ندارد');L['n'+i]='۶: '+F[i]+' / نیروی خالص';L['d'+i]='۶: '+F[i]+' / جهت'})}
+function fig(f){var h='<svg viewBox="0 0 200 70" width="100%" style="max-width:320px;display:block;margin:auto" direction="ltr"><rect x="78" y="10" width="44" height="50" fill="#ddd" stroke="#000"/>';
+f.forEach(function(v,side){v.forEach(function(n,i){var y=v.length==1?38:26+i*26,a=side?180:20,c=side?124:76,d=side?7:-7;h+='<path d="M'+a+' '+y+'H'+c+'M'+(c+d)+' '+(y-5)+'L'+c+' '+y+'L'+(c+d)+' '+(y+5)+'" stroke="#000" stroke-width="2" fill="none"/><text x="'+(a+c)/2+'" y="'+(y-6)+'" font-size="14" text-anchor="middle">'+fa(n)+'</text>'})});return h+'</svg>'}
+function paper(){
+forces();
+var C=mix(Object.keys(K).filter(function(k){return k[0]=='c'}).map(function(k){return K[k]}).concat('امواج زمین‌لرزه را ثبت می‌کند.'));
+function list(a,p,big){return a.map(function(t,i){return txt(p+i,t,big)}).join('')}
+var Q=[['درست یا نادرست',mix([0,1,2,3]).map(function(i){return sel('t'+i,[['د','درست'],['ن','نادرست']],TF[i])}).join('')],['جاهای خالی',B.map(function(t){return '<div>'+t.replace(/\{(\d)\}/g,'<input class="in" data-k="b$1">')+'</div>'}).join('')],['چهارگزینه‌ای',MC.map(function(q,i){return sel('m'+i,same(mix(q[1])),q[0])}).join('')],['توضیح مناسب را انتخاب کن',['سبلان','تفتان','سنگ پا'].map(function(t,i){return sel('c'+i,same(C),t)}).join('')],['پاسخ کوتاه',list(O,'o',1)],['نیروی خالص و جهت حرکت جعبه‌ی ساکن',F.map(function(t,i){return fig(S.R[i])+txt('n'+i,['الف','ب','پ'][i]+') نیروی خالص:')+sel('d'+i,same(['راست','چپ','ساکن']),'جهت حرکت:')}).join('')],['نیرو چه اثری دارد؟',list(E,'e',1)],['با دلیل پاسخ بده',list(Y,'y',1)],['به زبان خودت توضیح بده',list(Z,'z',1)]];app.innerHTML=S.ord.map(function(c,i){return card(fa(i+1)+') '+Q[c][0],Q[c][1])}).join('')+'<button id="end">پایان و ثبت آزمون</button>';
+[].forEach.call(app.querySelectorAll('[data-k]'),function(x){x.value=S.a[x.dataset.k]||'';x.oninput=x.onchange=function(){var k=x.dataset.k,n=Date.now();if(/^[oeyz]/.test(k))S.T[k]=(S.T[k]||0)+n-last;last=n;S.a[k]=x.value;save()}});
+var sure=0;S.T=S.T||{};last=Date.now();$('end').onclick=function(){if(sure++)finish();else this.textContent='مطمئنی؟ دوباره بزن تا ثبت شود'};$('bar').style.display='block';tick()}
+function norm(v){return String(v||'').replace(/[۰-۹]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)}).replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[\s\u200c-]/g,'')}
+function finish(){if(S.done)return;S.done=Date.now();save();report()}
+function report(){forces();$('bar').style.display='none';var ok=0,n=0,a=S.a;
+for(var k in K){n++;if((k[0]=='n'?norm(a[k]).replace(/[^0-9]/g,''):norm(a[k]))==norm(K[k]))ok++}
+[/مایع|گاز/,/مایع|گاز/,/لرز/,/نیمه/,/جسم/].forEach(function(x,i){n++;var v=norm(a['b'+i]);if(x.test(v)&&!(i==1&&v==norm(a.b0)))ok++});
+var t='نام: '+S.name+'\nشروع: '+when(S.start)+'\nپایان: '+when(S.done)+'\nکل زمان: '+dur(S.done-S.start)+'\nدفعات قطع اینترنت: '+fa(S.net||0)+'\nدفعات خروج از صفحه: '+fa(S.out)+'\nنمره‌ی خودکار (بخش‌های ۱ تا ۴ و ۶): '+fa(ok)+' از '+fa(n)+'\n';
+for(var q in L)t+='\n'+L[q]+'\n← '+(q[0]=='t'?{'د':'درست','ن':'نادرست'}[a[q]]||'بی‌پاسخ':a[q]||'بی‌پاسخ')+(/^[oeyz]/.test(q)&&a[q]?'\n(زمان پاسخ: '+dur((S.T||{})[q]||0)+')':'')+'\n';
+app.innerHTML='<div class="c"><b>📩 آزمون تو ثبت شد، ولی هنوز به دست معلم نرسیده است!<br>۱. دکمه‌ی «کپی گزارش» را بزن.<br>۲. در شاد، در صفحه‌ی شخصی معلمت ارسال کن.</b><button id="cp">کپی گزارش</button><pre id="rp"></pre></div>';$('rp').textContent=t;
+$('cp').onclick=function(){var x=document.createElement('textarea');x.value=t;app.appendChild(x);x.select();document.execCommand('copy');x.remove();this.textContent='کپی شد؛ حالا در شاد به صفحه‌ی شخصی معلمت ارسال کن'}}
+function tick(){if(!S||S.done)return;var s=Math.max(0,Math.ceil((until()-Date.now())/1000));$('bar').textContent=S.out?'⚠️ یک بار خارج شدی؛ اگر دوباره خارج شوی، آزمون بسته می‌شود.':'از صفحه خارج نشو';if(!s)return finish();setTimeout(tick,1000)}
+document.addEventListener('visibilitychange',function(){if(document.hidden&&S&&!S.done){S.out++;save();if(S.out>=2)finish()}});
+window.addEventListener('offline',function(){if(S&&!S.done){S.net=(S.net||0)+1;save()}});
+['copy','cut','paste','contextmenu'].forEach(function(e){document.addEventListener(e,function(v){if(S&&!S.done)v.preventDefault()})});
+function home(){
+try{S=JSON.parse(localStorage.getItem(id))}catch(e){}
+if(S)return S.done?report():paper();
+var now=Date.now();if(now>W[1]){app.innerHTML='<div class="c">زمان آزمون تمام شده است.</div>';return}
+if(now<W[0]){app.innerHTML='<div class="c">آزمون '+when(W[0])+' شروع می‌شود.</div>';setTimeout(home,5000);return}
+app.innerHTML='<div class="c">از صفحه خارج نشوید.<br><b>در پایان، دکمه‌ی «کپی گزارش» را بزن و آن را در شاد به صفحه‌ی شخصی معلمت ارسال کن.</b><input id="nm" placeholder="نام و نام خانوادگی"><button id="go">شروع آزمون</button></div>';
+$('go').onclick=function(){var v=$('nm').value.trim();if(!v||Date.now()>W[1])return;S={name:v,start:Date.now(),out:0,a:{}};save();paper()}}
+window.onhashchange=function(){location.reload()};home();
+</script></body></html>
